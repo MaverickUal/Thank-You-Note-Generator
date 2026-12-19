@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Overdue thanks</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Who did you never properly thank?</h1>
+  <p>A teacher, a friend, an old boss. Three answers make a note you can send today.</p>
+  <label for="who">Their name<input id="who" placeholder="Mei" autocomplete="off"></label>
+  <label for="did">What did they do? Start with "you"<input id="did" placeholder="you stayed late to help me prepare" autocomplete="off"></label>
+  <label for="change">What did it change for you? Start with "I"<input id="change" placeholder="I got the job and started to trust myself" autocomplete="off"></label>
+  <label for="note">Your note (edit it until it sounds like you)<textarea id="note"></textarea></label>
+  <button id="copy" type="button">Copy note</button>
+  <p id="said" role="status">Nothing you type here is saved or sent.</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
